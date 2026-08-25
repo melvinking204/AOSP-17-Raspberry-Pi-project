@@ -1,0 +1,40 @@
+cc_prebuilt_binary {
+    name: "WS_xinchDSI_Screen.ko",
+    srcs: ["WS_xinchDSI_Screen.ko"],
+    vendor: true,
+    relative_install_path: "modules",
+    check_elf_files: false,
+    strip: { none: true },
+}
+cc_prebuilt_binary {
+    name: "WS_xinchDSI_Touch.ko",
+    srcs: ["WS_xinchDSI_Touch.ko"],
+    vendor: true,
+    relative_install_path: "modules",
+    check_elf_files: false,
+    strip: { none: true },
+}
+cc_prebuilt_binary {
+    name: "WS_xinchDSI_Screen_Interface.ko",
+    srcs: ["WS_xinchDSI_Screen_Interface.ko"],
+    vendor: true,
+    relative_install_path: "modules",
+    check_elf_files: false,
+    strip: { none: true },
+}
+cc_prebuilt_binary {
+    name: "WS_xinchDSI_Touch_Interface.ko",
+    srcs: ["WS_xinchDSI_Touch_Interface.ko"],
+    vendor: true,
+    relative_install_path: "modules",
+    check_elf_files: false,
+    strip: { none: true },
+}
+cc_prebuilt_binary {
+    name: "ilitek.ko",
+    srcs: ["ilitek.ko"],
+    vendor: true,
+    relative_install_path: "modules",
+    check_elf_files: false,
+    strip: { none: true },
+}
